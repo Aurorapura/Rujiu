@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches RujiuDarkColors.surface so the launch frame / splash does not flash light. -->
+    <color name="rujiu_background">#161311</color>
+</resources>

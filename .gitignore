@@ -1,0 +1,40 @@
+# Secrets and machine-local files
+local.properties
+*.jks
+*.keystore
+*.p12
+.env
+
+# Build output
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+**/bin/
+**/obj/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Test and runtime exports
+*.log
+*.hprof
+/tools/private/
+
+# Internal development docs and per-machine verification artifacts
+# (not part of the public repository)
+/SPEC.md
+/tasks/
+/docs/specs/
+/docs/verification.md
+/docs/acceptance-fixtures/
+/docs/acceptance-shots/

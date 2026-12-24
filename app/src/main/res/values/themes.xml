@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the pre-Compose frame and splash read this theme. RujiuTheme takes over the window
+         background and the system-bar icon tint once Compose is on screen; the values-night
+         override keeps the very first frame from flashing cream in system dark mode. -->
+    <style name="Theme.Rujiu" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/rujiu_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

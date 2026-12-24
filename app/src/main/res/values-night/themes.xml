@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- System dark mode: dark pre-Compose frame, dark window background, light system-bar icons.
+         RujiuTheme still owns the in-app palette and re-applies the bar appearance on recomposition. -->
+    <style name="Theme.Rujiu" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/rujiu_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
